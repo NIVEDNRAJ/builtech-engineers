@@ -1,0 +1,11 @@
+{
+  // Cloudflare Workers static-assets deployment for the BQu website.
+  // `npm run build` writes the site to ./dist; `npx wrangler deploy` uploads it.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bqubuilders",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

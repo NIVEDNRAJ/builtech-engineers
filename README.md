@@ -80,7 +80,7 @@ Brand colours (sampled from the logo) and typography are defined once in
    - Framework preset: **Vite** (or *None*)
    - Build command: `npm run build`
    - Build output directory: `dist`
-   - Environment variable (optional): `NODE_VERSION` = `20`
+   - Environment variable: `NODE_VERSION` = `22` (Vite 8 needs Node 20.19+ or 22.12+)
 4. **Save and Deploy.** The site goes live at `https://<project>.pages.dev` in about a minute.
    Every later `git push` redeploys automatically.
 
