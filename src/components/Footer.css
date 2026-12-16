@@ -1,0 +1,142 @@
+.footer {
+  position: relative;
+  padding-top: clamp(64px, 8vw, 104px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  background: var(--navy-950);
+  color: var(--text-inverse-2);
+  font-size: 0.9375rem;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: min(28%, 360px);
+  height: 3px;
+  background: var(--orange-500);
+}
+
+.footer__top {
+  display: grid;
+  gap: 48px;
+  padding-bottom: 56px;
+}
+
+@media (min-width: 640px) {
+  .footer__top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .footer__top {
+    grid-template-columns: 1.5fr 0.8fr 1fr 0.9fr;
+    gap: 56px;
+  }
+}
+
+.footer__logo {
+  width: 230px;
+  max-width: 100%;
+  height: auto;
+}
+
+.footer__tagline {
+  margin-top: 28px;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 300;
+  color: var(--white);
+}
+
+.footer__parent {
+  margin-top: 6px;
+  font-size: var(--fs-sm);
+}
+
+.footer__social {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.footer__social a {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line-inverse);
+  color: var(--white);
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
+}
+
+.footer__social a:hover {
+  background: var(--orange-500);
+  border-color: var(--orange-500);
+  color: var(--navy-950);
+}
+
+.footer__heading {
+  margin-bottom: 18px;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--steel-300);
+}
+
+.footer__col ul {
+  display: grid;
+  gap: 10px;
+}
+
+.footer__col a {
+  transition: color 0.2s;
+}
+
+.footer__col a:hover {
+  color: var(--white);
+}
+
+.footer__contact li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  word-break: break-word;
+}
+
+.footer__contact svg {
+  flex: none;
+  color: var(--orange-500);
+}
+
+.footer__region {
+  margin-top: 14px;
+}
+
+.footer__map {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--orange-500);
+  border-bottom: 1px solid rgba(243, 122, 31, 0.5);
+}
+
+.footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding-block: 24px;
+  border-top: 1px solid var(--line-inverse);
+  font-size: var(--fs-sm);
+}
+
+.footer__top-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--white);
+}

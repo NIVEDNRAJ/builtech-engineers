@@ -1,0 +1,69 @@
+/*
+ * BQu design tokens
+ * Colours sampled directly from the official logo (References/Logo.jpeg).
+ */
+:root {
+  /* Brand — from the logo */
+  --navy-950: #071a2e;
+  --navy-900: #0a2440;
+  --navy-800: #0c2d4c; /* B shadow face */
+  --navy-700: #0d385a; /* Q / u — primary */
+  --steel-500: #3f7291; /* B highlight face */
+  --steel-300: #8fa9bd;
+  --steel-100: #dfe7ee;
+  --pillar-300: #b5bfc9; /* B pillar */
+  --orange-500: #f37a1f; /* Q tail — accent only */
+  --orange-600: #d9650f;
+
+  /* Neutrals */
+  --paper: #f6f5f1;
+  --paper-2: #eeede7;
+  --white: #ffffff;
+  --ink: #142231;
+  --ink-2: #3c4a58;
+  --ink-3: #66727e;
+  --line: rgba(13, 56, 90, 0.14);
+  --line-strong: rgba(13, 56, 90, 0.28);
+  --line-inverse: rgba(255, 255, 255, 0.16);
+  --text-inverse: #f3f6f9;
+  --text-inverse-2: rgba(232, 239, 245, 0.74);
+
+  /* Typography */
+  --font-display: 'Outfit Variable', 'Outfit', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-body: 'Source Sans 3 Variable', 'Source Sans 3', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1.0625rem;
+  --fs-lg: 1.1875rem;
+  --fs-h4: 1.25rem;
+  --fs-h3: clamp(1.375rem, 1.1rem + 0.9vw, 1.75rem);
+  --fs-h2: clamp(2rem, 1.35rem + 2.6vw, 3.5rem);
+  --fs-h1: clamp(2.5rem, 1.4rem + 4.6vw, 5.25rem);
+  --fs-stat: clamp(2.25rem, 1.6rem + 2.4vw, 3.5rem);
+
+  --tracking-wide: 0.22em;
+
+  /* Layout */
+  --container: 1240px;
+  --gutter: clamp(20px, 5vw, 48px);
+  --section-y: clamp(80px, 6rem + 4vw, 160px);
+  --header-h: 76px;
+
+  /* Signature cut corner, echoing the bevelled B and the Q stroke */
+  --cut: 28px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 0.7s;
+
+  --shadow-soft: 0 1px 2px rgba(7, 26, 46, 0.06), 0 12px 32px -12px rgba(7, 26, 46, 0.18);
+  --shadow-lift: 0 2px 4px rgba(7, 26, 46, 0.06), 0 28px 56px -20px rgba(7, 26, 46, 0.32);
+}
+
+@media (max-width: 720px) {
+  :root {
+    --header-h: 64px;
+    --cut: 18px;
+  }
+}

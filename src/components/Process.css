@@ -1,0 +1,122 @@
+.steps {
+  display: grid;
+  counter-reset: step;
+}
+
+.step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  grid-template-areas:
+    'num title'
+    'num text';
+  column-gap: 20px;
+  padding-bottom: 36px;
+}
+
+/* vertical rail on small screens */
+.step::before {
+  content: '';
+  position: absolute;
+  left: 27px;
+  top: 52px;
+  bottom: 0;
+  width: 1px;
+  background: var(--line-strong);
+}
+
+.step:last-child::before {
+  display: none;
+}
+
+.step__num {
+  grid-area: num;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--line-strong);
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  color: var(--navy-700);
+  background: var(--white);
+  transition:
+    background-color 0.3s,
+    color 0.3s,
+    border-color 0.3s;
+}
+
+.step:hover .step__num {
+  background: var(--navy-700);
+  border-color: var(--navy-700);
+  color: var(--white);
+}
+
+.step__node {
+  display: none;
+}
+
+.step__title {
+  grid-area: title;
+  align-self: end;
+  padding-top: 4px;
+  font-size: var(--fs-h4);
+  line-height: 1.25;
+}
+
+.step__text {
+  grid-area: text;
+  margin-top: 8px;
+  color: var(--ink-2);
+  font-size: 0.9875rem;
+}
+
+@media (min-width: 900px) {
+  .steps {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    row-gap: 64px;
+    column-gap: 32px;
+  }
+
+  .step {
+    display: block;
+    padding: 0;
+  }
+
+  /* horizontal rail across each row */
+  .step::before {
+    left: 72px;
+    right: -32px;
+    top: 28px;
+    bottom: auto;
+    width: auto;
+    height: 1px;
+    display: block;
+  }
+
+  .step:nth-child(4n)::before,
+  .step:last-child::before {
+    display: none;
+  }
+
+  .step__node {
+    display: block;
+    position: absolute;
+    top: 24px;
+    right: -20px;
+    width: 9px;
+    height: 9px;
+    background: var(--orange-500);
+    transform: rotate(45deg);
+  }
+
+  .step:nth-child(4n) .step__node,
+  .step:last-child .step__node {
+    display: none;
+  }
+
+  .step__title {
+    margin-top: 28px;
+  }
+}
