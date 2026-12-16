@@ -103,12 +103,15 @@
   color: var(--text-inverse-2);
 }
 
+.contact__offices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+}
+
 .contact__link {
-  justify-self: start;
-  margin-top: 4px;
-  font-size: var(--fs-sm);
-  color: var(--orange-500);
-  border-bottom: 1px solid rgba(243, 122, 31, 0.5);
+  border-bottom: 1px solid rgba(243, 122, 31, 0.55);
+  transition: color 0.2s;
 }
 
 /* Brochure download */

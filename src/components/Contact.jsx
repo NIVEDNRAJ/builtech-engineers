@@ -3,7 +3,7 @@ import { company, contact, contactSection } from '../content/site.js';
 import ContactForm from './ContactForm.jsx';
 import Eyebrow from './ui/Eyebrow.jsx';
 import Reveal from './ui/Reveal.jsx';
-import { mapsLink, whatsappLink } from './links.js';
+import { whatsappLink } from './links.js';
 import './Contact.css';
 
 export default function Contact() {
@@ -56,11 +56,21 @@ export default function Contact() {
                   <MapPin size={18} aria-hidden="true" /> Visit
                 </dt>
                 <dd>
-                  <span>{contact.offices.join(' · ')}</span>
-                  <span className="contact__muted">{contact.region}</span>
-                  <a className="contact__link" href={mapsLink()} target="_blank" rel="noopener noreferrer">
-                    Open in Google Maps
-                  </a>
+                  <span className="contact__offices">
+                    {contact.offices.map((o) => (
+                      <a
+                        key={o.name}
+                        className="contact__link"
+                        href={o.mapUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${o.name} office on Google Maps`}
+                      >
+                        {o.name}
+                      </a>
+                    ))}
+                  </span>
+                  <span className="contact__muted">{contact.region} · tap an office for directions</span>
                 </dd>
               </div>
               {contact.hours && (

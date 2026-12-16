@@ -1,7 +1,6 @@
 import { ArrowUp, Mail, MapPin, Phone } from 'lucide-react';
 import { company, contact, navigation, social } from '../content/site.js';
 import SocialIcon from './ui/SocialIcon.jsx';
-import { mapsLink } from './links.js';
 import './Footer.css';
 
 export default function Footer() {
@@ -67,16 +66,15 @@ export default function Footer() {
             <h2 className="footer__heading">Offices</h2>
             <ul className="footer__contact">
               {contact.offices.map((o) => (
-                <li key={o}>
+                <li key={o.name}>
                   <MapPin size={15} aria-hidden="true" />
-                  {o}
+                  <a href={o.mapUrl} target="_blank" rel="noopener noreferrer" aria-label={`${o.name} office on Google Maps`}>
+                    {o.name}
+                  </a>
                 </li>
               ))}
             </ul>
             <p className="footer__region">{contact.region}</p>
-            <a className="footer__map" href={mapsLink()} target="_blank" rel="noopener noreferrer">
-              Get directions
-            </a>
           </div>
         </div>
 

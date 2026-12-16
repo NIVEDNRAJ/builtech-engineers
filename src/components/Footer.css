@@ -116,13 +116,6 @@
   margin-top: 14px;
 }
 
-.footer__map {
-  display: inline-block;
-  margin-top: 10px;
-  color: var(--orange-500);
-  border-bottom: 1px solid rgba(243, 122, 31, 0.5);
-}
-
 .footer__bottom {
   display: flex;
   flex-wrap: wrap;

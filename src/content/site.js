@@ -29,23 +29,27 @@ export const company = {
 
 export const contact = {
   phones: [
-    { display: '+91 95395 02714', tel: '+919539502714' },
     { display: '+91 73060 11081', tel: '+917306011081' },
     { display: '+91 79944 10681', tel: '+917994410681' },
   ],
   whatsapp: {
-    number: '919539502714', // international format, digits only
+    number: '917994410681', // international format, digits only
     message: 'Hello BQu, I would like to discuss a project.',
   },
   email: 'contact@bqubuilders.com',
-  offices: ['Parambath', 'Kodasseri', 'Kakkattil'],
+  /** Each office links to its own Google Maps pin. */
+  offices: [
+    { name: 'Parambath', mapUrl: 'https://maps.app.goo.gl/uVrBzHDUMHv1aH8w6' },
+    { name: 'Kodasseri', mapUrl: 'https://maps.app.goo.gl/z6pksgTAPQN5pWcbA' },
+    { name: 'Kakkattil', mapUrl: 'https://maps.app.goo.gl/5t3ZT6BrPNo9RPNn9' },
+  ],
   region: 'Kozhikode, Kerala',
   map: {
     lat: 11.3555041,
     lng: 75.7589642,
-    label: 'BUIL-TECH Engineers & Architects',
+    label: 'BUIL-TECH Engineers & Architects, Parambath',
   },
-  hours: '', // TODO e.g. 'Mon – Sat · 9:00 am – 6:00 pm'
+  hours: '10:00 am – 5:00 pm',
   /**
    * Free form delivery via https://web3forms.com — enter
    * contact@bqubuilders.com there, copy the access key it emails you,
@@ -55,9 +59,9 @@ export const contact = {
   web3formsAccessKey: 'b36f9d86-9ade-49d3-aaf6-96d66affbd9f',
 };
 
-/** TODO: paste profile URLs. Empty links are hidden. */
+/** Empty links are hidden. TODO: Facebook, LinkedIn. */
 export const social = [
-  { network: 'instagram', label: 'Instagram', url: '' },
+  { network: 'instagram', label: 'Instagram', url: 'https://www.instagram.com/bqubuilders/' },
   { network: 'facebook', label: 'Facebook', url: '' },
   { network: 'linkedin', label: 'LinkedIn', url: '' },
 ];
@@ -134,7 +138,7 @@ export const leadership = {
       name: 'Mr. Jinankumar K. M.',
       initials: 'JK',
       role: 'Founder & Chairman',
-      credential: 'Diploma in Civil Engineering · Founded BUIL-TECH in 1986',
+      credential: 'Diploma in Civil Engineering · Licensed Engineer ‘B’ · Founded BUIL-TECH in 1986',
       photo: '', // TODO e.g. '/images/jinankumar-km.webp'
       bio: [
         'Holding a Diploma in Civil Engineering, he has developed extensive practical experience in building construction, civil engineering, project management and overall construction management since 1986. Throughout his career, he has been associated with diverse projects, including schools, colleges, resorts, residential developments and commercial establishments.',
@@ -147,7 +151,7 @@ export const leadership = {
       name: 'Mr. Arshith J.',
       initials: 'AJ',
       role: 'Managing Director',
-      credential: 'B.Tech in Civil Engineering · Led the transformation to BQu',
+      credential: 'B.Tech in Civil Engineering · Licensed Engineer ‘A’ · Led the transformation to BQu',
       photo: '', // TODO e.g. '/images/arshith-j.webp'
       bio: [
         'A B.Tech graduate in Civil Engineering, he has taken an active role in the company’s rebranding and organisational transformation. His responsibilities extend across project planning and execution, site supervision and coordination, architectural design, business development, marketing, financial administration and overall organisational management.',
@@ -284,11 +288,13 @@ export const whyUs = {
     { title: 'Close to you', text: 'Three offices across Kozhikode district, easy to reach.' },
   ],
   /**
-   * TODO: engineer licence / registration details.
-   * Example: { label: 'Licensed Engineer', value: 'Reg. No. XXXX, Kozhikode Corporation' }
+   * Engineer licences. Licence numbers are deliberately not published.
    * The credentials panel appears automatically once entries exist.
    */
-  credentials: [],
+  credentials: [
+    { label: 'Licensed Engineer ‘A’', value: 'Mr. Arshith J., Managing Director' },
+    { label: 'Licensed Engineer ‘B’', value: 'Mr. Jinankumar K. M., Founder & Chairman' },
+  ],
 };
 
 export const contactSection = {

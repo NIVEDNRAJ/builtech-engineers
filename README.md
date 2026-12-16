@@ -24,9 +24,7 @@ Placeholders waiting for details (search for `TODO` in `site.js`):
 | What | Where in `site.js` | Notes |
 |---|---|---|
 | Leadership photos | `leadership.people[].photo` | Put a portrait (4:5 ratio, ~800×1000) in `public/images/`, e.g. `/images/arshith-j.webp` |
-| Office hours | `contact.hours` | Hidden until filled |
-| Instagram / Facebook / LinkedIn | `social[].url` | Icons appear in the footer once a URL is set |
-| Engineer licence details | `whyUs.credentials` | A “Licences & registrations” panel appears once entries exist |
+| Facebook / LinkedIn | `social[].url` | Icons appear in the footer once a URL is set (Instagram is live) |
 | Contact form key | `contact.web3formsAccessKey` | See below |
 
 ### Contact form (Web3Forms — free)
