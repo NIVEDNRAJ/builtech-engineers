@@ -52,7 +52,7 @@ export const contact = {
    * and paste it below. Until then the form opens the visitor's email
    * app with the enquiry pre-filled.
    */
-  web3formsAccessKey: '',
+  web3formsAccessKey: 'b36f9d86-9ade-49d3-aaf6-96d66affbd9f',
 };
 
 /** TODO: paste profile URLs. Empty links are hidden. */
