@@ -64,8 +64,8 @@ export default function ContactForm() {
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
           access_key: accessKey,
-          subject: `New project enquiry from ${values.name} · bqubuilders.com`,
-          from_name: 'BQu Website',
+          subject: `New enquiry: ${values.projectType || 'Project'} – ${values.location || values.name}`,
+          from_name: 'BQu Builders – Website Enquiry',
           name: values.name,
           phone: values.phone,
           email: values.email || undefined,
